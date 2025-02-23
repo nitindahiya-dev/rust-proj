@@ -1,3 +1,5 @@
 /target
 main.exe
 main.pdb
+config.bat
+node_modules
